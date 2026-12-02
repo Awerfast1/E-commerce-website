@@ -90,7 +90,7 @@ function getAccountLabel(user: AuthUser | null) {
 }
 
 export const navCategories = [
-  { label: "Laptop", slug: "laptop" },
+  { label: "Máy tính", slug: "laptop" },
   { label: "Bàn phím", slug: "keyboards" },
   { label: "Chuột", slug: "mice" },
   { label: "Tai nghe", slug: "headphones" },
